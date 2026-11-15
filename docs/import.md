@@ -5,8 +5,8 @@ hide:
 
 # Import your leveling settings onto Sokora
 
-!!!warning "Not available yet"
-    This will release with Sokora 0.4.
+!!!example "Availability"
+    **Not available for Sokora**; this will release with **Sokora 0.4**. Already **available for [Canary](./canary.md).**
 
 A hard part of switching to a new and better bot (like Sokora) with a leveling system is that you probably were using another bot for this purpose before. This usually leaves you with three options:
 

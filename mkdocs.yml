@@ -5,7 +5,7 @@ repo_name: sokoradesu/sokora
 site_description: Documentation for Sokora, the beautifully crafted Discord bot that’s easy, powerful, and open-source.
 site_author: The Sokora team
 
-copyright: Copyright &copy; Subete
+copyright: Copyright &copy; the Sokora team and the open source contributors
 
 theme:
   name: material
@@ -40,7 +40,7 @@ plugins:
       enabled: true
   - minify
   - social:
-      cards_layout: default/variant
+      cards_layout: default/invert
   - llmstxt:
       markdown_description: Sokora is a beautifully-crafted, multipurpose, free and open source Discord bot with various easy to use yet powerful features.
       sections:
@@ -101,6 +101,7 @@ nav:
         - What you can do: users/mod/modtypes.md
       - Writing:
         - Dynamic variables: users/variables.md
+  - Canary: canary.md
   - Migrate your leveling bot: import.md
   - Interkora:
       - Welcome to Interkora: interkora/index.md

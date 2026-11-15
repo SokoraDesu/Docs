@@ -12,24 +12,18 @@ An attempt at creating an extensible bot you can build on top of.
 
     Upon enabling Interkora will warn users about not being stabilized, and the API won’t enforce versioning until we consider we’ve reached a better than “good enough” result. We want to heavily rely on community feedback for this.
 
-    !!!warning "It is also a work in progress"
+    **It is also a work in progress and most features are not implemented yet.**
 
-        Most features are not implemented yet.
+!!!example "Availability"
+    **Not available for Sokora**; this will release as a work-in-progress opt-in experiment with **Sokora 0.4**. Already **available for [Canary](../canary.md).**
 
 ## Introduction
 
-Power users like having command lines for the things they do and APIs for the things they use, and Interkora delivers both thing for the price of none. It adds
+Power users like having command lines for the things they do and APIs for the things they use, and Interkora delivers both thing for the price of none. It adds **command-like instructions** that can be **stacked and used in a programmatic fashion**. These are *not* text commands; your typical slash commands are still slash only and do not work in a text-based fashion. Interkora is a different thing that *can* be used via text (and other ways too).
 
-* **command-like instructions** that can be **stacked and used in a programmatic fashion**.
-* (work in progress; soon) **HTTP APIs** that can be **queried and utilized safely**.
-* (work in progress; soon) **a marketplace** for integrations built with this system to be **installed by users**.
-
-!!! question "Wait, is this just a marketing stunt for text commands?"
-    No. These are not text commands. Your typical slash commands are still slash only and do not work in a text-based fashion. Interkora is a different thing that *can* be used via text (and other ways too).
+This system can already be used (if enabled; remember its an experiment) together with webhooks to automate Sokora. More complex features like an HTTP API are being worked on, though not planned to release soon neither for stable nor Canary.
 
 ## A brief example
-
-### Interkora text command
 
 You can type the following command in the chat box, as if it was a terminal, to get data:
 
@@ -73,4 +67,4 @@ soko$reset welcome.join_text
 soko$drop welcome
 ```
 
-And many other things. Check the docs to learn more, serve yourself with the left sidebar.
+And you can do other things. Check the docs to learn more, serve yourself with the left sidebar.

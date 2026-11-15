@@ -50,7 +50,31 @@ Supported types are:
 
 ### Preconditions
 
-TODO: Properly document this. TL;DR its code that runs before changing the setting so you can run early checks and disallow changing it if the precondition does not succeed.
+Preconditions are specific functions that run before a setting change happens. Their purpose is, as the name implies, assert that specific conditions are met before changing a setting.
+
+They’re exported from the main setting definition file, and, as of now, preconditions are a responsibility of the user (this means both PSE and Interkora have to check them on their own).
+
+An example of a precondition is this one we have for enabling serverboard invites:
+
+```ts
+const invitePrecondition: SettingPrecondition<SqlType<"BOOL" | "CHANNEL">> = async (
+  interaction,
+  newValue,
+) => {
+  if (
+    newValue &&
+    interaction.guild &&
+    !(await safeMember(interaction.guild, interaction.client.user.id)).permissions.has(
+      PermissionFlagsBits.CreateInstantInvite | PermissionFlagsBits.ManageGuild,
+    )
+  )
+    return `The **Create Invite** and the **Manage Server** permissions are required for this setting to work.`;
+};
+```
+
+A precondition returns `string` if there’s an error (being the string the message PSE will show the user to explain the error) or `void` if everything’s okay and the setting change can happen.
+
+They take two arguments, the `interaction` the setting change comes from and the value the setting *will be set to* if the change is performed. So, in the example, we check if `newValue` is true (so, when using this with the invite setting we catch the user enabling invites and not disabling them), and use the interaction together with some helpers to check for the permissions needed. If we don’t have them, return a string explaining this error (in which case PSE should abort the change), otherwise don’t return anything and things will just work.
 
 ### Being iterable
 
@@ -64,7 +88,7 @@ So-called iterable objects are quite :sparkles: special :sparkles: (and a PITA t
 - You cannot nest objects (without PSE breaking beyond comprehension).
 
 !!!tip "Fun fact"
-    Yep, they’re indeed a PITA. In fact, if you go to sokora.org and scroll down a little, the section talking about our settings system has a barely visible easter egg that says “An embed\*is all it takes… \*and days of pain spent by the people who made this work“. Most of said pain came from here.
+    Yep, they’re indeed a PITA. In fact, if you go to sokora.org and scroll down a little, the section talking about our settings system has a barely visible easter egg that says “*An embed\*is all it takes… \*and days of pain spent by the people who made this work*”. Most of said pain came from here.
 
 Annoyance aside, they enable a great end user experience, so get used to them and don’t think twice if you think your next feature contribution could use an object or an iterable object setting.
 

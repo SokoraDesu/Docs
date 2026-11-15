@@ -8,13 +8,6 @@ hide:
 
 Welcome to the **Sokora** documentation!
 
-!!!failure "This site is unfinished"
-    There are many pages that are either:
-
-    - **Talking about stuff that isn’t available yet.** This documentation is for Sokora 0.4, which is releasing soon.
-    - **Unfinished or missing.** This site is a work in progress.
-    - **Bad quality explanations.** Work in progress!!
-
 Here you’ll find:
 
 

@@ -5,6 +5,9 @@ hide:
 
 # Moderate
 
+!!!example "Availability"
+    This will be added to Canary *after* 0.4, and will be added to the opt-in experiment phase of stable with Sokora 0.4.1.
+
 You can prepare moderation actions.
 
 ```bash
