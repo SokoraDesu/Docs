@@ -36,10 +36,11 @@ theme:
 
 plugins:
   - search
+  - optimize
+  - meta-descriptions
   - git-authors
   - git-revision-date-localized
-  - glightbox:
-      enabled: true
+  - glightbox
   - minify
   - social:
       cards_layout: default/invert
