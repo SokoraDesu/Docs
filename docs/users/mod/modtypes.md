@@ -2,11 +2,11 @@
 
 A tiny reference onto what you can do with Sokora and how it works.
 
-Icons are used to reflect the following properties:
+Tags are used to reflect the following properties:
 
-- :material-clock-time-two: Actions can be given a duration/expiry
-- :material-volume-mute: Actions that can be done silently
-- :material-undo: Actions that can be fully reverted
+- :material-clock-time-two: **TIME**: Actions can be given a duration/expiry
+- :material-volume-mute: **SILENT**: Actions that can be done silently
+- :material-undo: **UNDO:** Actions that can be fully reverted
 
 ## User moderation
 

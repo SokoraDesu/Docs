@@ -36,6 +36,8 @@ theme:
 
 plugins:
   - search
+  - git-authors
+  - git-revision-date-localized
   - glightbox:
       enabled: true
   - minify
@@ -96,6 +98,8 @@ nav:
       - Welcome to the user guide: users/index.md
       - Settings:
         - The in-bot settings panel: users/pse.md
+        - Server setting reference: users/settings/server.md
+        - User setting reference: users/settings/user.md
       - Moderation:
         - Cases: users/mod/cases.md
         - What you can do: users/mod/modtypes.md

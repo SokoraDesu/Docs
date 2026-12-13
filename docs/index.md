@@ -21,13 +21,13 @@ Here you’ll find:
 
     [:octicons-arrow-right-24: Get started](users/)
 
--   :material-code-tags-check:{ .lg .middle } **Tech guides**
+<!-- -   :material-code-tags-check:{ .lg .middle } **Tech guides**
 
     ---
 
     Learning material for **power users** wanting to **build on top of Sokora** (ICYMI, **[you can](/interkora)**).
 
-    [:octicons-arrow-right-24: Start building](interkora/)
+    [:octicons-arrow-right-24: Start building](interkora/) -->
 
 -   :octicons-code-of-conduct-16:{ .lg .middle } **Join the fun**
 

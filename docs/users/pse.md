@@ -2,7 +2,7 @@
 
 Sokora’s state-of-the-art settings menu (formally called "Peak Settings Editor", or PSE) can be confusing at first, since instead of taking command arguments or redirecting to a web dashboard, it shows a container with the current settings and a ton of toggles. This container is interactive and is the way you’re supposed to edit settings (faster and easier than most bots!)
 
-## 🔰 • PSE at a basic level
+## PSE at a basic level
 
 Most settings should be clear to understand.
 
@@ -15,7 +15,7 @@ Most settings should be clear to understand.
 
 **Changes apply instantly whenever you touch something**. If you fear accidental changes, enable settings logging via `/settings moderation` so you have a history of changes.
 
-## 🗃️ • OBJECT-type settings
+## OBJECT-type settings
 
 Some settings (so-called OBJECTS) are nested. They wield an <span class="discord-button">Open</span> button instead of an <span class="discord-button">Edit</span> one, after which two things can be found depending on whether it is a "static object" (merely an object) or an "iterable object" (a list of multiple objects):
 
@@ -34,7 +34,7 @@ Iterable objects give you a list where each entry is given a label specific to t
 
 The way they’re sorted is also setting-dependent (e.g., `leveling.rewards` sorts by level).
 
-## 🔄 • Resetting or deleting data
+## Resetting or deleting data
 
 There’s a <span class="discord-button discord-button--danger">Reset</span> button that shows up at the bottom of every PSE view whenever a setting has diverged from its default value. Clicking it opens a _resetting view_ where all changed settings have a <span class="discord-button">Select</span> button to their right.
 
@@ -44,7 +44,7 @@ Iterable views instead only have a <span class="discord-button discord-button--d
 
 In all cases, **hitting reset will show a confirmation dialog to double-check** if you really want to reset anything.
 
-## 📥 • Settings logging
+## Settings logging
 
 From `moderation.events` (assuming `moderation.channel` is set) you can enable an event called "settings". **When enabled, any settings change will be logged to the designated channel**, allowing to check what the previous value was and optionally revert it yourself.
 
