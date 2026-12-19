@@ -34,7 +34,10 @@ theme:
 plugins:
   - search
   - meta-descriptions
-  - git-authors
+  - git-authors:
+      show_email_address: false
+      show_line_count: true
+      show_contribution: true
   - git-revision-date-localized
   - glightbox
   - minify
