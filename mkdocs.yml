@@ -2,11 +2,9 @@ site_name: Sokora
 site_url: https://sokora.org/
 repo_url: https://github.com/SokoraDesu/Sokora
 repo_name: sokoradesu/sokora
-site_description: Documentation for Sokora, the beautifully crafted Discord bot that’s easy, powerful, and open-source.
+site_description: "Documentation for Sokora, the beautifully crafted Discord bot that’s easy, powerful, and open-source."
 site_author: The Sokora team
-
 copyright: Copyright &copy; the Sokora team and the open source contributors
-
 theme:
   name: material
   language: en
@@ -33,10 +31,8 @@ theme:
     - toc.follow
   icon:
     repo: fontawesome/brands/github
-
 plugins:
   - search
-  - optimize
   - meta-descriptions
   - git-authors
   - git-revision-date-localized
@@ -45,19 +41,17 @@ plugins:
   - social:
       cards_layout: default/invert
   - llmstxt:
-      markdown_description: Sokora is a beautifully-crafted, multipurpose, free and open source Discord bot with various easy to use yet powerful features.
+      markdown_description: "Sokora is a beautifully-crafted, multipurpose, free and open source Discord bot with various easy to use yet powerful features."
       sections:
         User-facing docs:
-        - users/*.md
+          - users/*.md
         Developer facing docs:
           - interkora/index.md: API docs
           - dev/*.md: Contributor guides
-
 extra:
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/sokoradesu/sokora
-
 markdown_extensions:
   - abbr
   - footnotes
@@ -89,23 +83,64 @@ markdown_extensions:
   - tables
   - toc:
       permalink: true
-
 extra_css:
   - stylesheets/extra.css
-
 nav:
   - Home: index.md
   - User guide:
       - Welcome to the user guide: users/index.md
       - Settings:
-        - The in-bot settings panel: users/pse.md
-        - Server setting reference: users/settings/server.md
-        - User setting reference: users/settings/user.md
+          - The in-bot settings panel: users/pse.md
+          - Server setting reference: users/settings/server.md
+          - User setting reference: users/settings/user.md
       - Moderation:
-        - Cases: users/mod/cases.md
-        - What you can do: users/mod/modtypes.md
+          - Cases: users/mod/cases.md
+          - What you can do: users/mod/modtypes.md
       - Writing:
-        - Dynamic variables: users/variables.md
+          - Dynamic variables: users/variables.md
+      - Commands:
+          - leaderboard: users/commands/leaderboard.md
+          - ping: users/commands/ping.md
+          - test: users/commands/test.md
+          - changelog: users/commands/changelog.md
+          - credits: users/commands/credits.md
+          - permcheck: users/commands/permcheck.md
+          - server: users/commands/server.md
+          - import: users/commands/import.md
+          - serverboard: users/commands/serverboard.md
+          - settings: users/commands/settings.md
+          - about: users/commands/about.md
+          - user:
+              - settings: users/commands/user/settings.md
+              - info: users/commands/user/info.md
+          - news:
+              - post: users/commands/news/post.md
+              - edit: users/commands/news/edit.md
+              - remove: users/commands/news/remove.md
+              - view: users/commands/news/view.md
+          - moderation:
+              - unmute: users/commands/moderation/unmute.md
+              - delwarn: users/commands/moderation/delwarn.md
+              - warn: users/commands/moderation/warn.md
+              - ban: users/commands/moderation/ban.md
+              - slowdown: users/commands/moderation/slowdown.md
+              - mute: users/commands/moderation/mute.md
+              - unban: users/commands/moderation/unban.md
+              - kick: users/commands/moderation/kick.md
+              - lock: users/commands/moderation/lock.md
+              - unlock: users/commands/moderation/unlock.md
+              - clear: users/commands/moderation/clear.md
+              - cases: users/commands/moderation/cases.md
+          - math:
+              - graph: users/commands/math/graph.md
+              - calc: users/commands/math/calc.md
+          - help:
+              - settings: users/commands/help/settings.md
+              - import: users/commands/help/import.md
+              - variables: users/commands/help/variables.md
+          - games:
+              - coin: users/commands/games/coin.md
+              - rps: users/commands/games/rps.md
   - Canary: canary.md
   - Migrate your leveling bot: import.md
   - Interkora:
@@ -116,17 +151,16 @@ nav:
           - Set: interkora/how/set.md
           - Query: interkora/how/query.md
           - Moderate: interkora/how/mod.md
-          # - Get to the source: interkora/how/source.md
       - Reference: interkora/reference.md
   - Developer guide:
-      - Welcome, contributor!: dev/index.md
+      - "Welcome, contributor!": dev/index.md
       - First steps: dev/101.md
       - The codebase:
-        - Overall structure: dev/structure.md
-        - Feature: dev/features.md
-        - Settings: dev/settings.md
-        - Testing: dev/testing.md
+          - Overall structure: dev/structure.md
+          - Feature: dev/features.md
+          - Settings: dev/settings.md
+          - Testing: dev/testing.md
       - Guidelines:
-        - Developer manual: dev/contributing.md
-        - Code quality: dev/ql.md
-        - Commit system: dev/subecommits.md
+          - Developer manual: dev/contributing.md
+          - Code quality: dev/ql.md
+          - Commit system: dev/subecommits.md
